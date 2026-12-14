@@ -1,0 +1,251 @@
+{
+  "source": "https://api.ted.europa.eu/v3/notices/search",
+  "query": "PD = (20261201 <> 20261214) AND FT = \"artificial intelligence\"",
+  "retrieved_on": "2026-12-14",
+  "total_matches": 10,
+  "result_count": 10,
+  "notices": [
+    {
+      "id": "865312-2026",
+      "url": "https://ted.europa.eu/en/notice/865312-2026/html",
+      "title": "Provision of Artificial Intelligence Services",
+      "description": "The general scope of this DPS is the sourcing of Artificial Intelligence Services “Artificial Intelligence Services”, for the purposes of this DPS, means the provision, licensing, subscription, configuration, development, integration, deployment, operation, maintenance, support, assurance or advisory support relating to AI systems, general-purpose AI models, machine-learning solutions and AI-enabled products or platforms. The scope is technology-neutral and includes both standard market solutions and services for the configuration or development of solutions tailored to the ESM’s requirements.",
+      "buyer": "European Stability Mechanism (ESM)",
+      "buyer_country": [
+        "LUX"
+      ],
+      "published": "2026-12-14",
+      "deadlines": [],
+      "notice_type": "cn-standard",
+      "cpv": [
+        "72200000"
+      ],
+      "relevance_score": 7.037,
+      "deadline_status": "deadline_not_confirmed"
+    },
+    {
+      "id": "847873-2026",
+      "url": "https://ted.europa.eu/en/notice/847873-2026/html",
+      "title": "RFAPD for the provision of Enterprise AI Adoption and Capability Development Services divided into 4 Lots to Technology Ireland ICT Skillne",
+      "description": "Technology Ireland ICT Skillnet intends to establish a Dynamic Purchasing System (DPS) comprising suitably qualified providers capable of delivering Enterprise AI Adoption and Capability Development Services. The purpose of the DPS is to provide Technology Ireland ICT Skillnet with a flexible mechanism through which specialist expertise can be engaged to support organisations in the planning, governance, adoption, deployment and operationalisation of Artificial Intelligence (AI). The DPS is not intended to procure specific AI software products, platforms or technology solutions. Rather, it is intended to provide access to expertise and support services that assist organisations in identifying opportunities, developing organisational capability, implementing appropriate governance arrangements, evaluating potential AI applications, deploying AI solutions and building long-term organisational readiness. Services commissioned under the DPS may vary depending on organisational requirements, sectoral context and levels of AI maturity. Support may be delivered through consultancy assignments, facilitated workshops, assessments, mentoring, capability-building initiatives, implementation guidance, peer-learning activities and other engagement approaches.",
+      "buyer": "Technology Ireland ICT Skillnet",
+      "buyer_country": [
+        "IRL"
+      ],
+      "published": "2026-12-07",
+      "deadlines": [
+        "2031-10-05"
+      ],
+      "notice_type": "cn-standard",
+      "cpv": [
+        "72221000"
+      ],
+      "relevance_score": 2.812,
+      "deadline_status": "open_deadline"
+    },
+    {
+      "id": "868067-2026",
+      "url": "https://ted.europa.eu/en/notice/868067-2026/html",
+      "title": "Cyber Security Consultancy and Technical Services",
+      "description": "DCDE seeks to appoint a partner to assist in the planning, implementation, and assure a cohesive programme that closes all gaps to compliance, operationalises Irish Risk Management Measures (RMMs) and NIS2 (Network and Information Security Directive (EU) 2022/2555) Article 21 measures, aligns DCDE to CyFun (Cyber Fundamentals Framework), and establishes governance, processes, and reporting required by the National Cyber Security Bill 2024. The appointed partner will deliver a comprehensive program addressing areas such governance, business continuity, risk management, operational resilience, and technical uplift to achieve compliance with NIS2 (Network and Information Security Directive (EU) 2022/2555), CyFun (Cyber Fundamentals Framework), and the National Cyber Security Bill 2024. The scope would include but is not limited to implementing risk analysis frameworks, incident handling processes, business continuity and disaster recovery plans, AI system security reviews (Artificial Intelligence), SAAS security reviews (Software as a Service) and supply chain security measures as well tabletop exercises and pen test reviews. It will also cover system acquisition and maintenance controls, vulnerability management, and assisting DCDE with coordinated vulnerability disclosure.",
+      "buyer": "Department of Children Disability and Equality",
+      "buyer_country": [
+        "IRL"
+      ],
+      "published": "2026-12-14",
+      "deadlines": [],
+      "notice_type": "can-standard",
+      "cpv": [
+        "72222300",
+        "72220000",
+        "72250000",
+        "72810000",
+        "72251000",
+        "72315000",
+        "72600000",
+        "72700000",
+        "72246000",
+        "80533100"
+      ],
+      "relevance_score": 1.861,
+      "deadline_status": "deadline_not_confirmed"
+    },
+    {
+      "id": "864682-2026",
+      "url": "https://ted.europa.eu/en/notice/864682-2026/html",
+      "title": "Dynamic Purchasing System for the provision of Training, Learning and Development Services to the Marine Institute",
+      "description": "The Marine Institute invites suitably qualified economic operators to submit an application for admission to a Dynamic Purchasing System (DPS) for the provision of Training, Learning and Development Services to the Marine Institute.",
+      "buyer": "Marine Institute_1141",
+      "buyer_country": [
+        "IRL"
+      ],
+      "published": "2026-12-14",
+      "deadlines": [],
+      "notice_type": "cn-standard",
+      "cpv": [
+        "80000000",
+        "80562000",
+        "80540000",
+        "80570000",
+        "80561000",
+        "80531200",
+        "80532000",
+        "80510000",
+        "80521000",
+        "80522000",
+        "80511000",
+        "80500000",
+        "80300000",
+        "79633000",
+        "79632000",
+        "80550000",
+        "80560000",
+        "80531000",
+        "80531100",
+        "80533000",
+        "80533100"
+      ],
+      "relevance_score": 1.655,
+      "deadline_status": "deadline_not_confirmed"
+    },
+    {
+      "id": "846010-2026",
+      "url": "https://ted.europa.eu/en/notice/846010-2026/html",
+      "title": "Strategic communication services",
+      "description": "The European Training Foundation (ETF) and the European Institute for Gender Equality (EIGE) are seeking support in designing and implementing communication strategies and campaigns to support their corporate and activity-level objectives. The contractor will provide advice, direction, specialist capacity and evaluation across the areas listed below: - Strategy, audience and messages - Campaign design and direction - Digital presence and discoverability - Measurement, evaluation and learning - Capacity building, internal communication and risk - Artificial intelligence in communication practice",
+      "buyer": "European Training Foundation (ETF); European Institute for Gender Equality",
+      "buyer_country": [
+        "ITA",
+        "LTU"
+      ],
+      "published": "2026-12-04",
+      "deadlines": [
+        "2027-02-03"
+      ],
+      "notice_type": "cn-standard",
+      "cpv": [
+        "79000000"
+      ],
+      "relevance_score": 1.564,
+      "deadline_status": "open_deadline"
+    },
+    {
+      "id": "862529-2026",
+      "url": "https://ted.europa.eu/en/notice/862529-2026/html",
+      "title": "JÄLKI-ILMOITUS Kuvantamisratkaisun ja siihen liittyvien palveluiden hankinta, Procurement of Imaging Solution and related services",
+      "description": "Hankinta toteutettiin kilpailullisena neuvottelumenettelynä (ks. liite 1 Menettelyn kuvaus). Hankinnan kohteena on kuvantamisratkaisun ja siihen liittyvien palveluiden hankinta. Hankinta koskee kuvien arkistointi- ja viestintäjärjestelmää (PACS), joka on tarkoitus korvata uudella ratkaisulla. Järjestelmäkokonaisuuteen voi kuulua myös radiologian tietojärjestelmän toiminnallisuuksia (RIS), tavoitteiden täyttymistä edistävä tekoälyalusta (AI-platform), ajanvaraukseen liittyvät toiminnallisuudet sekä puheentunnistusratkaisu. Tavoitteena on, että palvelupolku ajanvarauksen, radiologisen tietojärjestelmän (RIS), sekä kuvien arkistointi- ja viestintäjärjestelmän (PACS) välillä toimii optimaalisella tavalla. Asiakaskokemusta on tarkoitus kehittää yhtenäisen palvelumallin pohjalta. Tavoitteena on, että potilaille pystytään tarjoamaan tehokkaampaa diagnostiikkaa sekä hyvää hoitoa myös tulevaisuudessa. Tavoitteena on myös vähentää manuaalista ja päällekkäistä työtä. Kuvantamisratkaisun tulee olla sellainen, että se mahdollistaa sujuvan työskentelyn kaikille käyttäjäryhmille ja prosessien kehittämisen tuottavuuden lisäämiseksi. Käyttöönottoprojektiin voi sisältyä kuvien, kuvien metadatan ja RIS-datan migraatio tilaajan nykyisestä PACS-järjestelmästä. Palveluun sisältyy tuki- ja ylläpitotoimintaa ja siihen voi sisältyä myös 1. tason tuki toimittajalta. Lisäksi tavoitteena on selvittää ratkaisuja skaalautuvuuden osalta myös digipatologian ja kuvantamisen yhteisestä arkistointiratkaisusta. Tarkempi kuvaus nykytilasta, hankittavasta kuvantamisratkaisusta sekä hankintaan sisältyvistä palveluista on nähtävissä liitteessä 2 Kuvantamisen järjestelmien nyky- ja tavoitetilakuvaus. Jos asiakirjat on laadittu sekä suomeksi että englanniksi, tulkinnan ristiriitatilanteissa suomenkielinen teksti on ensisijainen. English translation: The procurement was carried out through a competitive dialogue procedure (see Annex 1: Description of the Procedure). The object of the procurement is imaging solution and related services. This procurement concerns the Picture Archiving and Communication System (PACS), which is intended to be replaced with a new solution. The solution entity may also include functionalities of a Radiology Information System (RIS), an artificial intelligence (AI) platform designed to support the achievement of the objectives, and functionalities related to appointment booking/scheduling, as well as a speech recognition solution. The objective is to ensure that the service path between appointment booking system, the radiological information system (RIS), and the picture archiving and communication system (PACS) operates optimally. The aim is to develop customer experience based on a unified service model. The objective is to provide patients with more efficient diagnostics and good care also in the future. In addition, the objective is to reduce the manual and overlapping work. The imaging solution must enable smooth workflows for all user groups and support the development of processes to improve productivity. The deployment project may include the migration of images, image metadata, and RIS data from the Client’s current PACS system. The service includes support and maintenance activities and may also include first-level support provided by the Supplier. The objective is also to explore solutions for scalability regarding a joint archiving solution for digital pathology and imaging. A more detailed description of the current state, the solution to be procured, and the services included in the procurement can be found in Annex 2: Current and target state description of imaging systems. If the documents have been drawn up in both Finnish and English, in the event of conflict of interpretation, the Finnish text shall prevail.",
+      "buyer": "HUS-yhtymä",
+      "buyer_country": [
+        "FIN"
+      ],
+      "published": "2026-12-11",
+      "deadlines": [],
+      "notice_type": "can-standard",
+      "cpv": [
+        "72000000",
+        "48329000",
+        "48800000",
+        "72200000",
+        "72210000",
+        "72230000",
+        "72250000",
+        "72260000"
+      ],
+      "relevance_score": 1.5,
+      "deadline_status": "deadline_not_confirmed"
+    },
+    {
+      "id": "832420-2026",
+      "url": "https://ted.europa.eu/en/notice/832420-2026/html",
+      "title": "ID 8593 - Consultazione preliminare di mercato per servizi di formazione specialistica in ambito Artificial Intelligence per analisti IT e sistemi documentali",
+      "description": "ID 8593 - Consultazione preliminare di mercato per servizi di formazione specialistica in ambito Artificial Intelligence per analisti IT e sistemi documentali",
+      "buyer": "Insiel Spa con socio unico Regione Autonoma Friuli Venezia Giulia",
+      "buyer_country": [
+        "ITA"
+      ],
+      "published": "2026-12-01",
+      "deadlines": [],
+      "notice_type": "pin-only",
+      "cpv": [
+        "80511000"
+      ],
+      "relevance_score": 0.55,
+      "deadline_status": "deadline_not_confirmed"
+    },
+    {
+      "id": "842968-2026",
+      "url": "https://ted.europa.eu/en/notice/842968-2026/html",
+      "title": "Framework agreement for legal services",
+      "description": "Description: The objective of the procurement is to enter into a contract for a Framework agreement that covers the contracting authority ́s need for legal services. The procurement shall not exclude any legal areas that may be relevant for UDI as governmental activities, but the need will particularly be concentrated within the following legal areas, and these four are defined as the main areas of the procurement: Privacy Workers' Rights Public Procurements (including contract law, right to damages and dispute resolution). Legal framework for Artificial Intelligence (KI)",
+      "buyer": "Utlendingsdirektoratet",
+      "buyer_country": [
+        "NOR"
+      ],
+      "published": "2026-12-04",
+      "deadlines": [
+        "2027-01-11"
+      ],
+      "notice_type": "cn-social",
+      "cpv": [
+        "79100000",
+        "79110000",
+        "79111000",
+        "79140000"
+      ],
+      "relevance_score": 0.379,
+      "deadline_status": "open_deadline"
+    },
+    {
+      "id": "861569-2026",
+      "url": "https://ted.europa.eu/en/notice/861569-2026/html",
+      "title": "Wykonanie usług publicznych w celu rozwoju społeczeństwa informacyjnego w Mieście Poznaniu",
+      "description": "1) Przedmiotem zamówienia jest realizacja prac rozwojowych i dostosowawczych istniejących systemów informatycznych Miasta Poznania oraz tworzenie nowych rozwiązań i usług z wykorzystaniem miejskiej infrastruktury IT. Prace obejmują w szczególności: I. Rozwój i Dostosowanie Istniejących Systemów: a) Systemy poznan.pl, BIP, PBO, POZ-ID, video.poznan.pl oraz Narzędzie Obiegu Dokumentów (zwane dalej Systemami): - wykonywanie prac rozwojowych i dostosowawczych zgodnie z aktualnymi potrzebami Miasta Poznania, które będą sukcesywnie definiowane w odrębnych Zleceniach; - zapewnienie zgodności wszystkich implementowanych funkcjonalności z zasadami dostępności cyfrowej (WCAG 2.1 i jej kolejnymi wersjami), wytycznymi projektowymi zespołu UI/UX PCSS oraz założeniami Architektury Informacyjnej Państwa (AIP); - poddawanie wszystkich zaimplementowanych funkcjonalności weryfikacji przez zespół testerów; - przeprowadzanie corocznych testów bezpieczeństwa i dostępności cyfrowej Systemów. b) Szczegółowe obszary prac rozwojowych i dostosowawczych obejmują m.in.: - wdrożenie projektu oprogramowania serwisu Fotoportal; - zaprojektowanie i wdrożenie nowej wersji Biuletynu Informacji Publicznej (BIP); - zaprojektowanie i wdrożenie System Obiegu Aktów Prawnych; - zaprojektowanie i wdrożenie oprogramowanie aplikacji dla Prezydentów do podpisu dokumentów w ramach narzędzia do obiegu dokumentów; - przebudowę IAP (Internetowego Asystenta Prezydenta) i IAR (Internetowego Asystenta Radnego) IARO (Internetowego Asystenta Radnego Osiedlowego); - modernizację formularzy elektronicznych; - modernizację mapy miejskiej; - rozbudowę retencji danych w systemach; - dostosowanie całego serwisu poznan.pl do nowego layoutu graficznego; - wdrożenie logowania domenowego z integracją baz użytkowników poznan.pl, BIP oraz domeny Urzędu Miasta; - rozbudowę strategicznych dla Miasta serwisów internetowych; - przebudowę panelu administracyjnego systemów poznan.pl i BIP; - wprowadzenie elementów Artificial Intelligence – AI do systemów (np.: wyszukiwarka, formularze); - bieżącą realizację zapotrzebowań zgłaszanych przez biura i wydziały Urzędu Miasta Poznania. II. Tworzenie Nowych Rozwiązań i Usług: a) budowa zupełnie nowych rozwiązań wykorzystujących infrastrukturę i narzędzia informatyczne związane z funkcjonowaniem Miasta; b) tworzenie usług integrujących systemy i programy wykorzystywane w Urzędzie Miasta Poznania; c) projektowanie nowych usług zgodnie ze standardem WCAG (Web Content Accessibility Guidelines). III. Licencja: Partner udzieli Miastu Poznań niewyłącznej licencji na czas nieokreślony z zastrzeżeniem, że licencja ta nie będzie mogła zostać wypowiedziana przez co najmniej 25 lat dla poniższych narzędzi/oprogramowani: a) do oprogramowania serwisu Fotoportal; b) do Biuletyn Informacji Publicznej – nowa wersja; c) do Systemu Obiegu Aktów Prawnych; d) do oprogramowania aplikacji dla Prezydentów do podpisu dokumentów w ramach narzędzia do obiegu dokumentów; e) do platformy video.poznan.pl – frontend nowej wersji strony. IV. Zlecenia Szczegółowe: Szczegółowe opisy nowych funkcjonalności lub nowych usług będą każdorazowo przedmiotem odrębnych Zleceń, składanych przez Miasto Poznań w trakcie trwania Umowy, zgodnie z aktualnymi potrzebami. Ramowy Opis i Harmonogram Prac zawiera Załącznik nr 3 do Umowy. V. Weryfikacja Jakości: Wszystkie przygotowywane usługi i funkcjonalności będą poddawane weryfikacji przez zespół testerów PCSS w celu zapewnienia ich prawidłowego działania i zgodności z wymaganiami WCAG2.1 2) Szczegółowy opis przedmiotu zamówienia znajduje się we wzorze umowy wraz z załącznikami, stanowiącym załącznik nr 5 do SWZ.",
+      "buyer": "Miasto Poznań - Urząd Miasta Poznania",
+      "buyer_country": [
+        "POL"
+      ],
+      "published": "2026-12-11",
+      "deadlines": [],
+      "notice_type": "can-modif",
+      "cpv": [
+        "72230000",
+        "72000000",
+        "72415000",
+        "48000000"
+      ],
+      "relevance_score": 0.209,
+      "deadline_status": "deadline_not_confirmed"
+    },
+    {
+      "id": "847541-2026",
+      "url": "https://ted.europa.eu/en/notice/847541-2026/html",
+      "title": "KI Rota",
+      "description": "Background and purpose Ålesund municipality currently has approx. 3,500 employees working on rota. The wish is for all rota planning to be supported by KI in the long term. The contracting authority needs a KI-based tool that allows entities with rota work to plan and develop work plans more automated than today. The aim of the agreement is to cover this need, as described in the requirement specifications, and facilitate for artificial intelligence to be used in as much of the rota planning as possible. The aim is to reduce the manual work, increase the quality of the rota and achieve better use of resources. What rota planning involves: Rota planning is the work of making work plans for entities where there is a need for staffing for different parts of the day. A rota plan contains a variable number of employees who often have variable job percentages. Typically these are health and care services, institutions and other services with 24 hour operation. A rota plan is to be built up by shifts/security guard codes and these can be day guards, evening shifts, night shifts, long duty guards or guards with a combination of active and passive time. A rota plan includes work on weekends and public holidays. A rota with work at different times of the day often means that work hours vary from week to week. An employee on a rota can get hours work a few weeks, other weeks work several hours. A rota is therefore to be built up over a period of 6 or 12 weeks. Annual rotaries shall be built up to 52 weeks. The working hours will be calculated on average over the given number of weeks. The average calculation of working hours must occur within the working environment law and the tariff agreement ́s limits. The rota shall take into account the competence need for each shift, continuity, fair distribution of uncomfortable shifts, employees ́ input and wishes as well as financial frames. The following needs form the basis of the procurement: Significantly reduced time: The entities require a tool that significantly reduces the time spent on rota planning, so that managers can prioritise professional development, employee follow-up and daily operations. Support with competence and manpower needs: There is a need for rota proposals to be based on manpower plans, competence requirements and available personnel, at the same time as individual needs and adaptations are safeguarded in a good way. Optimal use of resources: The municipality needs an overview of capacity and manpower. The system shall contribute to identifying over-/undercapacity and showing possibilities for more efficient resource allocation. Quality and regulations: The plans need support for legal working hours, steady weekend load, competence coverage and any local agreements. The tool shall contribute to the rota being developed and of high quality and within the current rules. The municipality would like a tool that can suggest good duty patterns and give employees the opportunity to come up with preferences that can be taken into account in the planning.",
+      "buyer": "Ålesund kommune",
+      "buyer_country": [
+        "NOR"
+      ],
+      "published": "2026-12-07",
+      "deadlines": [],
+      "notice_type": "cn-standard",
+      "cpv": [
+        "72212332",
+        "72243000",
+        "72000000",
+        "72222300",
+        "72212450",
+        "72212451",
+        "72260000",
+        "72262000",
+        "72212330",
+        "72200000",
+        "72220000",
+        "72227000",
+        "72222000",
+        "72212300"
+      ],
+      "relevance_score": 0.198,
+      "deadline_status": "deadline_not_confirmed"
+    }
+  ]
+}
